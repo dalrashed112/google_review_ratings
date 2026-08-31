@@ -26,7 +26,7 @@ The dataset used in this project was obtained from **Kaggle** and contains Googl
 
 ## Training Program
 
-This project was developed by: Deemah Alrashed as part of the **Data Visualization and Storytelling (SDA-DSC-112)** training program at at [SDAIA Academy](https://github.com/SDAIAAcademy).
+This project was developed by: **Deemah Alrashed** as part of the Data Visualization and Storytelling (SDA-DSC-112) training program at at [SDAIA Academy](https://github.com/SDAIAAcademy).
 
 Instructor: Eng. Faisal Alwadie
 
